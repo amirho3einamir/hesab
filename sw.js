@@ -1,5 +1,5 @@
 // با هر تغییر در فایل‌ها، شماره‌ی نسخه را بالا ببر تا گوشی نسخه‌ی جدید را بگیرد.
-var CACHE = 'hesab-v2';
+var CACHE = 'hesab-v3';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (e) {
